@@ -2,21 +2,21 @@
   "ads1": {
     "image": "https://i.pinimg.com/1200x/bf/54/46/bf544615c952c5d0e2d04d2e77863e7c.jpg",
     "link": "https://play.google.com/store/apps/details?id=com.ObbyPrison.EscapeBarry",
-    "enabled": true
+    "enabled": false
   },
   "ads2": {
     "image": "https://play-lh.googleusercontent.com/wBbXz4rFseIlPPVYIfN9qx3GYN4yPz7Hj86ODSlTc8yJ-6gV2RrbZQvZQH-f-vDnhCw69bXzgeFd1121FvsPcQ=w480-h960",
     "link": "https://play.google.com/store/apps/details?id=com.granny.madgranny",
-    "enabled": true
+    "enabled": false
   },
   "ads3": {
     "image": "https://example.com/ad3.png",
     "link": "https://play.google.com/store/apps/details?id=com.game3",
-    "enabled": true
+    "enabled": false
   },
   "ads4": {
     "image": "https://example.com/ad4.png",
     "link": "https://play.google.com/store/apps/details?id=com.game4",
-    "enabled": true
+    "enabled": false
   }
 }
